@@ -1,7 +1,7 @@
 # 🏗️ Cement Procurement & Supplier Analytics Dashboard
 
 <p align="center">
-  <img src="images/procurement-overview.png" alt="Dashboard Overview" width="100%">
+  <img src="images/1.png" alt="Dashboard Overview" width="100%">
 </p>
 
 <p align="center">
@@ -98,7 +98,7 @@ Business Insights & Decisions
 
 ## 📦 Procurement Overview Dashboard
 
-![Overview](images/procurement-overview.png)
+![Overview](images/1.png)
 
 ### Key KPIs
 
@@ -113,7 +113,7 @@ Business Insights & Decisions
 
 ## 🤝 Supplier Performance Dashboard
 
-![Supplier Performance](images/supplier-performance.png)
+![Supplier Performance](images/2.png)
 
 ### Metrics Included
 
